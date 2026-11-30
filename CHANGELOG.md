@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/pwgreco/kardigan/compare/v0.3.0...v0.3.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* bump sigs.k8s.io/controller-runtime ([#11](https://github.com/pwgreco/kardigan/issues/11)) ([95408a4](https://github.com/pwgreco/kardigan/commit/95408a4508de46a822245ba3f0681485b11bf5fe))
+
 ## [0.3.0](https://github.com/pwgreco/kardigan/compare/v0.2.0...v0.3.0) (2026-11-12)
 
 
