@@ -15,7 +15,7 @@ name: kardigan
 
 services:
   mimir:
-    image: grafana/mimir:3.2.4
+    image: grafana/mimir:3.2.6
     container_name: kardigan-mimir
     command: ["-config.file=/etc/mimir/mimir.yaml"]
     volumes:
