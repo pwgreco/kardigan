@@ -42,7 +42,7 @@ services:
       - mimir
 
   grafana:
-    image: grafana/grafana:13.3.0
+    image: grafana/grafana:13.3.2
     container_name: kardigan-grafana
     environment:
       - GF_AUTH_ANONYMOUS_ENABLED=true
