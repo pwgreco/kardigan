@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.1](https://github.com/pwgreco/kardigan/compare/v0.3.0...v0.3.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* bump github.com/prometheus/common from 0.73.1 to 0.74.0 ([#12](https://github.com/pwgreco/kardigan/issues/12)) ([9b2abe1](https://github.com/pwgreco/kardigan/commit/9b2abe14ff537401079b2b3e3e83236aecd8864e))
+* bump go.opentelemetry.io/otel/sdk from 1.46.0 to 1.47.0 ([#8](https://github.com/pwgreco/kardigan/issues/8)) ([7241ffd](https://github.com/pwgreco/kardigan/commit/7241ffdbbd66c3a1ba03c2a26a0228bf9e52b7ef))
+* bump go.opentelemetry.io/otel/trace from 1.46.0 to 1.47.0 ([#9](https://github.com/pwgreco/kardigan/issues/9)) ([55896fa](https://github.com/pwgreco/kardigan/commit/55896fa6b5012a41f90944d7def93e1cc42a8b26))
+* bump sigs.k8s.io/controller-runtime ([#11](https://github.com/pwgreco/kardigan/issues/11)) ([95408a4](https://github.com/pwgreco/kardigan/commit/95408a4508de46a822245ba3f0681485b11bf5fe))
+* bump the kubernetes group across 1 directory with 3 updates ([#19](https://github.com/pwgreco/kardigan/issues/19)) ([01480bc](https://github.com/pwgreco/kardigan/commit/01480bc2563e53bcb6c8d0e2ad4ff2fd49c061c9))
+
 ## [0.3.0](https://github.com/pwgreco/kardigan/compare/v0.2.0...v0.3.0) (2026-11-12)
 
 
