@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/pwgreco/kardigan/compare/v0.3.1...v0.3.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* bump the kubernetes group with 3 updates ([#22](https://github.com/pwgreco/kardigan/issues/22)) ([279e24c](https://github.com/pwgreco/kardigan/commit/279e24ce6ab6c0396dcc9102e1b36423a065cfb9))
+
 ## [0.3.1](https://github.com/pwgreco/kardigan/compare/v0.3.0...v0.3.1) (2026-12-08)
 
 
